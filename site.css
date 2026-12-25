@@ -148,3 +148,9 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:370px){.hero .btn{font-size:14px;padding:13px 12px;gap:7px}.intro p{font-size:16px}.sign{font-size:13px}.screens img{border-width:3px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::after,*::before{transition:none!important}}
 .close-at-end{display:block;width:100%;margin-top:22px;padding:12px 0;border-top:1px solid var(--rule);font-weight:550}
+.computer .portrait{position:absolute;width:77%;aspect-ratio:.96;overflow:hidden;border:10px solid white;border-radius:26px;box-shadow:0 12px 32px #322c1e19,0 1px 3px #312c151c;transform:rotate(3.5deg)}
+.computer .portrait img{width:100%;height:100%;object-fit:cover;object-position:58% center;filter:none}
+.computer .retro{width:39%;bottom:-1%;left:0;transform:rotate(-8deg);filter:drop-shadow(0 10px 12px #24232045)}
+.computer:after{width:42%;height:10%;left:0;bottom:-4%;opacity:.48;transform:rotate(-5deg)}
+@media(max-width:1000px){.computer .portrait{width:85%;border-width:8px}.computer .retro{width:42%;left:-5%;bottom:calc(50% - 19vw)}.computer:after{display:none}}
+@media(max-width:760px){.hero{gap:26px}.computer{width:min(97%,390px)}.computer .portrait{width:84%}.computer .retro{width:39%;bottom:3%;left:0}}
