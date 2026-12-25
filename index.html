@@ -18,7 +18,7 @@
   <link rel="icon" href="assets/mark.svg">
   <link rel="preload" href="assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=3">
+  <link rel="stylesheet" href="site.css?v=4">
   <script defer src="site.js?v=3"></script>
 </head>
 <body id="top">
@@ -198,47 +198,11 @@
     <div>
       <h2>Обо мне</h2>
       <p class="lead">С 2024 года работаю на фрилансе. Обсуждаю задачу с заказчиком, пишу код и остаюсь на связи после запуска.</p>
+    </div>
+    <div>
       <p>На сайтах заказчика перестали работать формы заявок. Я очистила сайты от вредоносного кода, обновила Joomla и восстановила отправку уведомлений на почту.</p>
       <p>Для другого проекта развернула сайт на Django в Docker, настроила Caddy и проверила, что после перезагрузки сервера сайт поднимается сам.</p>
       <a class="secondary" href="https://t.me/jfghmrr" target="_blank" rel="noopener noreferrer">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-    </div>
-    <div class="examples">
-      <h3>Примеры кода</h3>
-      <details open name="examples">
-          <summary>Отмена перемещения мебели</summary>
-          <div class="snippet">
-            <pre><code>  undo(current: <i>T</i>): <i>T</i> | <i>null</i> {
-    <b>const</b> value = <i>this</i>.past.pop()
-    <b>if</b> (value === <i>undefined</i>) <b>return</b> <i>null</i>
-    <i>this</i>.future.push(current)
-    <b>return</b> value
-  }</code></pre>
-            <a href="https://github.com/jfghmrr/Le.codes_Hack/blob/164044803f691db38b2cf95f2d278551a1a1c153/src/editor-model.ts#L343-L348" target="_blank" rel="noopener noreferrer"><span>MoveLogic · editor-model.ts</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-        </details>
-        <details name="examples">
-          <summary>Статусы заявки в базе данных</summary>
-          <div class="snippet">
-            <pre><code><b>enum</b> <i>RequestStatus</i> {
-  DRAFT
-  PENDING
-  APPROVED
-  REJECTED
-}</code></pre>
-            <a href="https://github.com/jfghmrr/petViza/blob/b0ffd1434bb2c2f41ec06023e49303aa5f3c7bb4/server/prisma/schema.prisma#L21-L26" target="_blank" rel="noopener noreferrer"><span>Виза · schema.prisma</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-        </details>
-        <details name="examples">
-          <summary>Смена порядка сортировки</summary>
-          <div class="snippet">
-            <pre><code><b>export</b> <b>function</b> nextSortOrder(current) {
-  <b>if</b> (current === <i>null</i>) <b>return</b> <em>"asc"</em>;
-  <b>if</b> (current === <em>"asc"</em>) <b>return</b> <em>"desc"</em>;
-  <b>return</b> <i>null</i>;
-}</code></pre>
-            <a href="https://github.com/jfghmrr/Test-task-Infotecs/blob/4fcd8fe78438d46ee1e3cd20913c6b68cfbd5911/src/utils/getValue.js#L7-L11" target="_blank" rel="noopener noreferrer"><span>Таблица пользователей · getValue.js</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-        </details>
     </div>
   </section>
   <section class="resume wrap" id="resume">
