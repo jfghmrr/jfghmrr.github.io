@@ -6,20 +6,20 @@
   <title>Арина Васильева — fullstack-разработчик</title>
   <meta name="description" content="Портфолио Арины Васильевой. Веб-сервисы, API и мобильные приложения. Шесть проектов со ссылками на код и демо, опыт работы и резюме в PDF.">
   <link rel="canonical" href="https://jfghmrr.github.io/">
-  <meta name="theme-color" content="#f8f5ec">
+  <meta name="theme-color" content="#fcf4f4">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Арина Васильева — fullstack-разработчик">
   <meta property="og:description" content="Веб-сервисы, API и мобильные приложения. Проекты, код и резюме.">
   <meta property="og:url" content="https://jfghmrr.github.io/">
-  <meta property="og:image" content="https://jfghmrr.github.io/assets/preview.jpg?v=3">
+  <meta property="og:image" content="https://jfghmrr.github.io/assets/preview.jpg?v=5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="preload" href="assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=4">
-  <script defer src="site.js?v=3"></script>
+  <link rel="stylesheet" href="site.css?v=5">
+  <script defer src="site.js?v=5"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -33,7 +33,7 @@
 <a class="skip" href="#main">К содержанию</a>
 <div class="hero">
   <header class="wrap">
-    <a class="brand" href="#top" aria-label="Арина Васильева, в начало"><svg viewBox="0 0 42 42" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M17 0h8v11l8-8 6 6-8 8h11v8H31l8 8-6 6-8-8v11h-8V31l-8 8-6-6 8-8H0v-8h11L3 9l6-6 8 8Z"/></svg>jfghmrr</a>
+    <a class="brand" href="#top" aria-label="Арина Васильева, в начало"><span aria-hidden="true">А<i>В</i></span></a>
     <nav id="nav" aria-label="Навигация">
       <a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#resume">Резюме</a><a href="#contact">Контакты</a>
     </nav>
@@ -44,26 +44,11 @@
     </div>
   </header>
   <section class="intro wrap" id="main" aria-labelledby="name">
-    <div class="pitch">
-      <div class="role">Fullstack-разработчик</div>
-      <h1 id="name">Арина<br>Васильева</h1>
-      <p>Пишу веб-сервисы и мобильные приложения. Собираю интерфейсы на React, разрабатываю API и&nbsp;работаю с&nbsp;PostgreSQL.</p>
-      <div class="actions">
-        <a class="primary" href="#projects">Смотреть проекты <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-        <a class="secondary" href="#resume">Резюме <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-      </div>
-    </div>
-    <div class="portrait">
-      <div class="orbit back"></div>
-      <div class="photo">
-        <img src="assets/arina.jpg" width="1440" height="960" alt="Арина Васильева" fetchpriority="high">
-        <div class="letters" aria-hidden="true"></div>
-      </div>
-      <div class="orbit front"></div>
-      <span class="spark" aria-hidden="true"><svg viewBox="0 0 42 42" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M17 0h8v11l8-8 6 6-8 8h11v8H31l8 8-6 6-8-8v11h-8V31l-8 8-6-6 8-8H0v-8h11L3 9l6-6 8 8Z"/></svg></span>
-      <button type="button" id="portrait-mode" aria-label="Портрет из символов" aria-pressed="false" hidden>
-        <span>Фото</span><span>ASCII</span>
-      </button>
+    <h1 id="name"><i>Арина</i> <img src="assets/arina.jpg" width="1440" height="960" alt="" fetchpriority="high"> <span>Васильева</span></h1>
+    <p>Я fullstack-разработчик. Пишу API, веб‑сервисы и&nbsp;мобильные приложения.</p>
+    <div class="actions">
+      <a class="primary" href="#projects">Мои проекты <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      <a class="secondary" href="https://t.me/jfghmrr" target="_blank" rel="noopener noreferrer">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </div>
   </section>
 </div>
@@ -119,7 +104,7 @@
     </template>
   </article>
   <article data-project="room" data-cats="mobile">
-    <div class="art room"><img src="assets/room.jpg" width="1080" height="810" loading="lazy" decoding="async" alt="Модель комнаты"><img src="assets/scan.jpg" width="682" height="1500" loading="lazy" decoding="async" alt="Сканирование комнаты в MoveLogic"></div>
+    <div class="art room"><img src="assets/room.jpg" width="1080" height="810" loading="lazy" decoding="async" alt="Модель комнаты"><img src="assets/editor.jpg" width="436" height="907" loading="lazy" decoding="async" alt="Трёхмерный редактор комнаты в MoveLogic"></div>
     <div class="project-body">
       <div class="credit">Мобильная разработка</div>
       <h3><a data-open href="https://github.com/jfghmrr/Le.codes_Hack">MoveLogic <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
@@ -224,7 +209,7 @@
       <a href="mailto:arinaarshin05@gmail.com">arinaarshin05@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       <a class="" href="https://t.me/jfghmrr" target="_blank" rel="noopener noreferrer">Telegram <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a><a class="" href="https://github.com/jfghmrr" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </div>
-    <div class="end"><a class="brand" href="#top" aria-label="Арина Васильева, в начало"><svg viewBox="0 0 42 42" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M17 0h8v11l8-8 6 6-8 8h11v8H31l8 8-6 6-8-8v11h-8V31l-8 8-6-6 8-8H0v-8h11L3 9l6-6 8 8Z"/></svg>jfghmrr</a><a class="up" href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
+    <div class="end"><a class="brand" href="#top" aria-label="Арина Васильева, в начало"><span aria-hidden="true">А<i>В</i></span></a><a class="up" href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
   </div>
 </footer>
 <dialog aria-labelledby="project-name">

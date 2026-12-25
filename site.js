@@ -81,7 +81,7 @@ function setNight(value) {
   hero.classList.toggle('night', value);
   document.body.classList.toggle('dark', value);
   theme.setAttribute('aria-pressed', String(value));
-  document.querySelector('meta[name=theme-color]').content = value ? '#191723' : '#f8f5ec';
+  document.querySelector('meta[name=theme-color]').content = value ? '#26131d' : '#fcf4f4';
 }
 try { setNight(localStorage.getItem('night') === 'true'); } catch {}
 theme.addEventListener('click', () => {
@@ -89,22 +89,3 @@ theme.addEventListener('click', () => {
   setNight(night);
   try { localStorage.setItem('night', String(night)); } catch {}
 });
-
-const portrait = document.querySelector('.portrait');
-const mode = document.querySelector('#portrait-mode');
-if (CSS.supports('background-clip', 'text') || CSS.supports('-webkit-background-clip', 'text')) {
-  mode.hidden = false;
-  mode.addEventListener('click', event => {
-    if (event.detail && event.target !== mode) {
-      const wantsType = event.target === mode.lastElementChild;
-      if (wantsType === portrait.classList.contains('type-view')) return;
-    }
-    const active = portrait.classList.toggle('type-view');
-    mode.setAttribute('aria-pressed', String(active));
-    const text = portrait.querySelector('.letters');
-    if (!text.textContent) {
-      const pattern = '<>##&&@{{/0x1}}React/*[]*/API+===()PostgreSQL42?TypeScript#Rust@';
-      text.textContent = pattern.repeat(180);
-    }
-  });
-}
