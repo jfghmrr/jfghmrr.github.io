@@ -147,3 +147,4 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){.hero .btn{font-size:14px;padding:13px 12px;gap:7px}.intro p{font-size:16px}.sign{font-size:13px}.screens img{border-width:3px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::after,*::before{transition:none!important}}
+.close-at-end{display:block;width:100%;margin-top:22px;padding:12px 0;border-top:1px solid var(--rule);font-weight:550}

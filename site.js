@@ -31,7 +31,14 @@ if (modal.showModal) {
       const visual = card.querySelector('.art').cloneNode(true);
       visual.classList.add(card.classList[1]);
       body.replaceChildren(visual, card.querySelector('template').content.cloneNode(true));
+      const closeAtEnd = document.createElement('button');
+      closeAtEnd.type = 'button';
+      closeAtEnd.className = 'close-at-end';
+      closeAtEnd.textContent = 'Закрыть';
+      closeAtEnd.addEventListener('click', () => modal.close());
+      body.append(closeAtEnd);
       modal.showModal();
+      closeAtEnd.hidden = modal.scrollHeight <= modal.clientHeight + 1;
       modal.scrollTop = 0;
     });
   }
