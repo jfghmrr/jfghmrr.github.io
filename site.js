@@ -81,7 +81,7 @@ function setNight(value) {
   hero.classList.toggle('night', value);
   document.body.classList.toggle('dark', value);
   theme.setAttribute('aria-pressed', String(value));
-  document.querySelector('meta[name=theme-color]').content = value ? '#26131d' : '#fcf4f4';
+  document.querySelector('meta[name=theme-color]').content = value ? '#3c303a' : '#fff9fa';
 }
 try { setNight(localStorage.getItem('night') === 'true'); } catch {}
 theme.addEventListener('click', () => {
