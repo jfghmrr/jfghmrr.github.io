@@ -79,8 +79,9 @@ const hero = document.querySelector('.hero');
 theme.hidden = false;
 function setNight(value) {
   hero.classList.toggle('night', value);
+  document.body.classList.toggle('dark', value);
   theme.setAttribute('aria-pressed', String(value));
-  document.querySelector('meta[name=theme-color]').content = value ? '#151932' : '#c7c9f1';
+  document.querySelector('meta[name=theme-color]').content = value ? '#191723' : '#f8f5ec';
 }
 try { setNight(localStorage.getItem('night') === 'true'); } catch {}
 theme.addEventListener('click', () => {
@@ -89,14 +90,21 @@ theme.addEventListener('click', () => {
   try { localStorage.setItem('night', String(night)); } catch {}
 });
 
-const clock = document.querySelector('#clock');
-const formatter = new Intl.DateTimeFormat('ru-RU', {
-  timeZone: 'Europe/Moscow', hour: '2-digit', minute: '2-digit'
-});
-function updateTime() {
-  const now = new Date();
-  clock.dateTime = now.toISOString();
-  clock.textContent = formatter.format(now);
+const portrait = document.querySelector('.portrait');
+const mode = document.querySelector('#portrait-mode');
+if (CSS.supports('background-clip', 'text') || CSS.supports('-webkit-background-clip', 'text')) {
+  mode.hidden = false;
+  mode.addEventListener('click', event => {
+    if (event.detail && event.target !== mode) {
+      const wantsType = event.target === mode.lastElementChild;
+      if (wantsType === portrait.classList.contains('type-view')) return;
+    }
+    const active = portrait.classList.toggle('type-view');
+    mode.setAttribute('aria-pressed', String(active));
+    const text = portrait.querySelector('.letters');
+    if (!text.textContent) {
+      const pattern = '<>##&&@{{/0x1}}React/*[]*/API+===()PostgreSQL42?TypeScript#Rust@';
+      text.textContent = pattern.repeat(180);
+    }
+  });
 }
-updateTime();
-setInterval(updateTime, 15000);
