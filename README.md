@@ -2,7 +2,7 @@
 
 [Портфолио](https://jfghmrr.github.io/) · [Проекты](https://jfghmrr.github.io/#projects) · [Резюме](https://jfghmrr.github.io/#resume) · [Контакты](https://jfghmrr.github.io/#contact)
 
-![Арина Васильева, fullstack-разработчик](assets/preview.jpg)
+![Арина Васильева, fullstack-разработчик](assets/preview.jpg?v=7)
 
 ## Проекты
 
